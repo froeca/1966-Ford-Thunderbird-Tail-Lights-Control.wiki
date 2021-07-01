@@ -6,10 +6,10 @@ Most of the discussion following will focus on the design, construction, and tes
 
 ## Wiki Directory:
 
-* [Introduction](https://github.com/froeca/Software-Defined-Radio/wiki/1.-Introduction): A brief introduction to the project and discussion of the intended operation.
+* [Introduction](https://github.com/froeca/1966-Ford-Thunderbird-Tail-Lights-Control/wiki/1.-Introduction): A brief introduction to the project and discussion of the intended operation.
 * [Design](https://github.com/froeca/Software-Defined-Radio/wiki/2.-Hardware-Design): Design objectives and notes. Design simulations can be found [here.](https://github.com/froeca/1966-Ford-Thunderbird-Tail-Lights-Control/tree/master/Simulations)
-* [Construction and Testing](https://github.com/froeca/Software-Defined-Radio/wiki/3.-Construction-and-Testing): Notes on circuit construction and testing.
-* [Part List/Data Sheets](https://github.com/froeca/Software-Defined-Radio/wiki/4.-Part-List-and-Data-Sheets): Complete table of parts and data sheets used in project.
-* [Results](https://github.com/froeca/Software-Defined-Radio/wiki/5.-Results): A brief listing of the final results and future work to do on my SDR reciever.
+* [Construction and Testing](https://github.com/froeca/1966-Ford-Thunderbird-Tail-Lights-Control/wiki/3.-Construction-and-Testing): Notes on circuit construction and testing.
+* [Part List/Data Sheets](https://github.com/froeca/1966-Ford-Thunderbird-Tail-Lights-Control/wiki/4.-Part-List-and-Data-Sheets): Complete table of parts and data sheets used in project.
+* [Results](https://github.com/froeca/1966-Ford-Thunderbird-Tail-Lights-Control/wiki/5.-Results): A brief listing of the final results and future work to do on my SDR reciever.
 
 Thanks so much for taking a look at my Ford Thunderbird Tailight Control project! If you have any questions feel free to get in touch with me.
